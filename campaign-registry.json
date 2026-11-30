@@ -1081,10 +1081,10 @@
           "channelID": "1482882973266083984",
           "fileName": "fo_ch5-the-threaded-path.json",
           "isActive": true,
-          "last_synced_id": "1575287731653976234",
-          "messageCount": 442,
+          "last_synced_id": "1576775189264334859",
+          "messageCount": 443,
           "order": 5,
-          "lastMessageTimestamp": "2026-11-25T23:11:02.657000+00:00",
+          "lastMessageTimestamp": "2026-11-30T01:41:40.187000+00:00",
           "threads": [
             {
               "threadID": "1484919932688011507",
@@ -1115,7 +1115,8 @@
                   "active": false,
                   "emoji": "🔞"
                 }
-              }
+              },
+              "nsfwCount": 0
             },
             {
               "threadID": "1484919279555186802",
@@ -1146,7 +1147,8 @@
                   "active": false,
                   "emoji": "🔞"
                 }
-              }
+              },
+              "nsfwCount": 0
             },
             {
               "threadID": "1507843585813385330",
@@ -1177,7 +1179,8 @@
                   "active": false,
                   "emoji": "🔞"
                 }
-              }
+              },
+              "nsfwCount": 0
             },
             {
               "threadID": "1507838319885549710",
@@ -1208,7 +1211,8 @@
                   "active": false,
                   "emoji": "🔞"
                 }
-              }
+              },
+              "nsfwCount": 0
             },
             {
               "threadID": "1510471160867848273",
@@ -1239,7 +1243,8 @@
                   "active": false,
                   "emoji": "🔞"
                 }
-              }
+              },
+              "nsfwCount": 0
             },
             {
               "threadID": "1511523223408345199",
@@ -1270,7 +1275,8 @@
                   "active": false,
                   "emoji": "🔞"
                 }
-              }
+              },
+              "nsfwCount": 0
             },
             {
               "threadID": "1515498322100748310",
@@ -1301,7 +1307,8 @@
                   "active": false,
                   "emoji": "📌"
                 }
-              }
+              },
+              "nsfwCount": 0
             }
           ],
           "syncStatus": "active",
@@ -1328,7 +1335,8 @@
               "active": false,
               "emoji": "🔞"
             }
-          }
+          },
+          "nsfwCount": 0
         },
         {
           "title": "☆READ FIRST☆",
@@ -1755,9 +1763,9 @@
           "isActive": true,
           "visible": false,
           "syncStatus": "active",
-          "last_synced_id": "1576308526421385227",
-          "messageCount": 15133,
-          "lastMessageTimestamp": "2026-11-28T18:47:19.095000+00:00",
+          "last_synced_id": "1576970122571022458",
+          "messageCount": 15144,
+          "lastMessageTimestamp": "2026-11-30T14:36:15.909000+00:00",
           "source_exists": true,
           "threads": [
             {
@@ -1765,8 +1773,8 @@
               "displayName": "Syoca Dm (Ciara)",
               "isActive": true,
               "syncStatus": "active",
-              "last_synced_id": "1571162812498186432",
-              "messageCount": 174,
+              "last_synced_id": "1576598631342014596",
+              "messageCount": 175,
               "tags": [],
               "tagStats": {
                 "action": {
@@ -1893,8 +1901,8 @@
               "displayName": "Dave/Yogi Dm (Wes Del Fin)",
               "isActive": true,
               "syncStatus": "active",
-              "last_synced_id": "1574199420751188141",
-              "messageCount": 3023,
+              "last_synced_id": "1576764552417247263",
+              "messageCount": 3029,
               "tags": [],
               "tagStats": {
                 "action": {
