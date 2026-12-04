@@ -1755,9 +1755,9 @@
           "isActive": true,
           "visible": false,
           "syncStatus": "active",
-          "last_synced_id": "1577743601696251935",
-          "messageCount": 15155,
-          "lastMessageTimestamp": "2026-12-02T17:49:47.703000+00:00",
+          "last_synced_id": "1578048179213963377",
+          "messageCount": 15156,
+          "lastMessageTimestamp": "2026-12-03T14:00:04.642000+00:00",
           "source_exists": true,
           "threads": [
             {
@@ -1829,8 +1829,8 @@
               "displayName": "Emil Dm (Iyola Kett)",
               "isActive": true,
               "syncStatus": "active",
-              "last_synced_id": "1572974747250327655",
-              "messageCount": 955,
+              "last_synced_id": "1578048179213963377",
+              "messageCount": 956,
               "tags": [],
               "tagStats": {
                 "action": {
