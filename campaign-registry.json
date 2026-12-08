@@ -1755,9 +1755,9 @@
           "isActive": true,
           "visible": false,
           "syncStatus": "active",
-          "last_synced_id": "1579137922249138244",
-          "messageCount": 15161,
-          "lastMessageTimestamp": "2026-12-06T14:10:19.628000+00:00",
+          "last_synced_id": "1579685053829480571",
+          "messageCount": 15166,
+          "lastMessageTimestamp": "2026-12-08T14:00:04.586000+00:00",
           "source_exists": true,
           "threads": [
             {
@@ -1797,8 +1797,8 @@
               "displayName": "Devily Dms (Lis Garah)",
               "isActive": true,
               "syncStatus": "active",
-              "last_synced_id": "1574524847336333505",
-              "messageCount": 581,
+              "last_synced_id": "1579860118307086437",
+              "messageCount": 582,
               "tags": [],
               "tagStats": {
                 "action": {
