@@ -1755,9 +1755,9 @@
           "isActive": true,
           "visible": false,
           "syncStatus": "active",
-          "last_synced_id": "1580619786180632771",
-          "messageCount": 15171,
-          "lastMessageTimestamp": "2026-12-10T16:18:43.521000+00:00",
+          "last_synced_id": "1580981169405698173",
+          "messageCount": 15173,
+          "lastMessageTimestamp": "2026-12-11T16:14:43.996000+00:00",
           "source_exists": true,
           "threads": [
             {
@@ -1893,8 +1893,8 @@
               "displayName": "Dave/Yogi Dm (Wes Del Fin)",
               "isActive": true,
               "syncStatus": "active",
-              "last_synced_id": "1576764552417247263",
-              "messageCount": 3029,
+              "last_synced_id": "1580978206658269338",
+              "messageCount": 3030,
               "tags": [],
               "tagStats": {
                 "action": {
