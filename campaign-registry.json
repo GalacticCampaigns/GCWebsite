@@ -1755,9 +1755,9 @@
           "isActive": true,
           "visible": false,
           "syncStatus": "active",
-          "last_synced_id": "1582034448902520983",
-          "messageCount": 15183,
-          "lastMessageTimestamp": "2026-12-14T14:00:05.397000+00:00",
+          "last_synced_id": "1582419067153817724",
+          "messageCount": 15188,
+          "lastMessageTimestamp": "2026-12-15T15:28:25.534000+00:00",
           "source_exists": true,
           "threads": [
             {
@@ -1861,8 +1861,8 @@
               "displayName": "Death Dm (Varda Nisyren)",
               "isActive": true,
               "syncStatus": "active",
-              "last_synced_id": "1577323405794086936",
-              "messageCount": 1484,
+              "last_synced_id": "1582396845278236696",
+              "messageCount": 1485,
               "tags": [],
               "tagStats": {
                 "action": {
@@ -1925,8 +1925,8 @@
               "displayName": "Sage Playground",
               "isActive": true,
               "syncStatus": "active",
-              "last_synced_id": "1572249965349179434",
-              "messageCount": 222,
+              "last_synced_id": "1582396829536878675",
+              "messageCount": 223,
               "tags": [],
               "tagStats": {
                 "action": {
