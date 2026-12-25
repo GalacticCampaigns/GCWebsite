@@ -1755,9 +1755,9 @@
           "isActive": true,
           "visible": false,
           "syncStatus": "active",
-          "last_synced_id": "1585316373075071037",
-          "messageCount": 15219,
-          "lastMessageTimestamp": "2026-12-23T15:21:17.095000+00:00",
+          "last_synced_id": "1585865628219347078",
+          "messageCount": 15235,
+          "lastMessageTimestamp": "2026-12-25T03:43:49.726000+00:00",
           "source_exists": true,
           "threads": [
             {
